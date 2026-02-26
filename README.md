@@ -10,9 +10,12 @@ It includes data preparation, data modelling, executive dashboard design, and cl
 ## Project Structure
 
 Online-Retail-PowerBI-Project/
+|
 │
 ├── OnlineRetailDashboard.pbix -> Power Bi report
+|
 ├── ProcessEvidence.pdf -> Screenshots documenting what was done
+|
 └── README.md  -> Project documentation
 
 ---
